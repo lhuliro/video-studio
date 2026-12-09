@@ -11,6 +11,7 @@ re-sent.
 - `STYLE.md`: my taste in numbers. Every visual decision comes from it, through `src/style/`.
 - Skills in `.claude/skills/`: `remotion-best-practices` (and the other `remotion-*` skills when a topic comes up),
   `frontend-design` before you design anything new, `earshot` before you make sound.
+- `watch` skill: when I send a video link (reel, TikTok, YouTube) or a reference video, use it to see what's in it.
 - `names.txt`: names and products Whisper must spell right. Add to it when I correct a spelling.
 
 ## Tools (installed by `scripts/setup.sh` at the start of every session)

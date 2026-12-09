@@ -13,3 +13,7 @@ videos/*/audio/*.wav
 *.mp4
 *.mov
 *.wav
+
+# Python bytecode (watch skill)
+__pycache__/
+*.pyc
